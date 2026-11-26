@@ -1,0 +1,2 @@
+# Review-queue entries are added on plan branches and on dev; a merge keeps both sides' additions.
+docs/plans/review.md merge=union
